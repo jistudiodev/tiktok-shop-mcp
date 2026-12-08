@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiktok-shop-sdk"
+version = "1.0.0"
+description = "Zero-dependency Python SDK for 43-endpoint TikTok & TikTok Shop Global API across 22+ countries (no-watermark MP4, Whisper VTT, Shop SKUs)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "JiStudio", email = "dev@jistudio.dev"}]
+keywords = ["tiktok", "tiktok-shop", "tiktok-api", "ecommerce", "rapidapi", "apify"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://jistudiodev.github.io/tiktok-shop-mcp/"
+Repository = "https://github.com/jistudiodev/tiktok-shop-mcp"
+Documentation = "https://jistudiodev.github.io/tiktok-shop-mcp/"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tiktok_shop_sdk*"]

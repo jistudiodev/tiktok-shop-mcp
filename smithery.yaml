@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - rapidApiKey
+    properties:
+      rapidApiKey:
+        type: string
+        description: RapidAPI key for TikTok & TikTok Shop Global API (43 endpoints)
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/tiktok-mcp.mjs'],
+      env: { RAPIDAPI_KEY: config.rapidApiKey }
+    })

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "jistudio-tiktok-shop": {
+      "url": "https://tiktok-scraper-api.minhnghiathcstp.workers.dev/mcp",
+      "headers": {
+        "X-RapidAPI-Key": "YOUR_RAPIDAPI_KEY"
+      }
+    }
+  }
+}

@@ -1,0 +1,2328 @@
+{
+  "info": {
+    "name": "JiStudio TikTok & TikTok Shop Global API (43 Routes · 22+ Countries)",
+    "description": "43-endpoint global multi-country TikTok & TikTok Shop Data API + Remote MCP Server (/mcp) supporting 22+ regions (US, UK/GB, ID, TH, MY, PH, SG, VN, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE). Extracts no-watermark HD video, transcripts & translation, creator analytics, comments, hashtags, music, trending feeds, live rooms, and TikTok Shop product, seller, and affiliate data in structured JSON.\n\nGet your free RapidAPI key at: https://rapidapi.com/Techssss/api/tiktok-data-tiktok-shop-no-watermark-video\nOpen-source SDKs & MCP servers: https://github.com/jistudiodev",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "RAPIDAPI_KEY",
+      "value": "YOUR_RAPIDAPI_KEY",
+      "type": "string"
+    },
+    {
+      "key": "RAPIDAPI_HOST",
+      "value": "tiktok-data-tiktok-shop-no-watermark-video.p.rapidapi.com",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Video, Profile & Trends",
+      "item": [
+        {
+          "name": "1. No-Watermark HD Video, Whisper VTT, Shop Products, CapCut & VQScore",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/video",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "video"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "TikTok video URL or numeric video_id (also accepts ?video_id= or ?id=)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "1. No-Watermark HD Video, Whisper VTT, Shop Products, CapCut & VQScore — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "2. User Profile, Followers, Hearts, Seller Status & Snowflake Account Age",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/user",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "user"
+              ],
+              "query": [
+                {
+                  "key": "username",
+                  "value": "khaby.lame",
+                  "description": "TikTok @username or profile URL (global)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "2. User Profile, Followers, Hearts, Seller Status & Snowflake Account Age — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "3. Creator Latest Videos & Aggregated Pinned TikTok Shop Products (Real-Time)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/user-posts",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "user-posts"
+              ],
+              "query": [
+                {
+                  "key": "username",
+                  "value": "hasaki.vn",
+                  "description": "TikTok @username (global)",
+                  "disabled": false
+                },
+                {
+                  "key": "limit",
+                  "value": "6",
+                  "description": "Max videos to hydrate (1-12)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "3. Creator Latest Videos & Aggregated Pinned TikTok Shop Products (Real-Time) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "4. Influencer Engagement Rate %, Sponsorship Valuation USD & Bio Email Lead Extractor",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/creator-analytics",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "creator-analytics"
+              ],
+              "query": [
+                {
+                  "key": "username",
+                  "value": "khaby.lame",
+                  "description": "TikTok @username (global)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "4. Influencer Engagement Rate %, Sponsorship Valuation USD & Bio Email Lead Extractor — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "5. Video Comments, Likes, Replies & Commenter Country/Region",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/comments",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "comments"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://www.tiktok.com/@tiktok/video/7106594312292453675",
+                  "description": "TikTok video URL or numeric video_id (also accepts ?video_id= or ?id=)",
+                  "disabled": false
+                },
+                {
+                  "key": "limit",
+                  "value": "20",
+                  "description": "Number of comments (1-50, also accepts ?count=)",
+                  "disabled": false
+                },
+                {
+                  "key": "cursor",
+                  "value": "0",
+                  "description": "Pagination cursor",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "5. Video Comments, Likes, Replies & Commenter Country/Region — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "6. Global Multi-Country Trending Videos Feed (No-Watermark MP4 & Audio MP3)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/trending",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "trending"
+              ],
+              "query": [
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                },
+                {
+                  "key": "limit",
+                  "value": "10",
+                  "description": "Number of trending videos (1-25)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "6. Global Multi-Country Trending Videos Feed (No-Watermark MP4 & Audio MP3) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "8. Photo Mode Carousel HD Unwatermarked Slide Images + Audio MP3",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/slideshow",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "slideshow"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "TikTok video URL or numeric video_id (also accepts ?video_id= or ?id=)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "8. Photo Mode Carousel HD Unwatermarked Slide Images + Audio MP3 — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "16. Hashtag Viral Videos (No-Watermark MP4s) & Total Hashtag View Count (Real-Time, Multi-Country)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/hashtag-videos",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "hashtag-videos"
+              ],
+              "query": [
+                {
+                  "key": "hashtag",
+                  "value": "tiktokshop",
+                  "description": "Hashtag name without # (any language/country)",
+                  "disabled": false
+                },
+                {
+                  "key": "limit",
+                  "value": "10",
+                  "description": "Max viral videos to return (1-20)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "16. Hashtag Viral Videos (No-Watermark MP4s) & Total Hashtag View Count (Real-Time, Multi-Country) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "17. 64-Bit Snowflake Timestamp Decoder (id >> 32): Exact Creation Date & Age for User/Video/Seller/Room IDs",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/snowflake-decode",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "snowflake-decode"
+              ],
+              "query": [
+                {
+                  "key": "ids",
+                  "value": "6816691226508608513,7494613065224063735,7708707570608835861",
+                  "description": "Comma-separated 64-bit TikTok IDs",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "17. 64-Bit Snowflake Timestamp Decoder (id >> 32): Exact Creation Date & Age for User/Video/Seller/Room IDs — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "31. Explore Feed, Category Viral Feed & Related Videos (Multi-Region Discovery)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/explore-related-videos",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "explore-related-videos"
+              ],
+              "query": [
+                {
+                  "key": "video_id",
+                  "value": "7708707570608835861",
+                  "description": "Optional seed video_id or URL to also fetch related videos",
+                  "disabled": false
+                },
+                {
+                  "key": "count",
+                  "value": "10",
+                  "description": "Number of videos per feed (1-20)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "31. Explore Feed, Category Viral Feed & Related Videos (Multi-Region Discovery) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "35. Nested Comment Replies Extractor (with Commenter Region & Likes)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/comment-replies",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "comment-replies"
+              ],
+              "query": [
+                {
+                  "key": "video_id",
+                  "value": "6718335390845095173",
+                  "description": "TikTok video_id or video URL",
+                  "disabled": false
+                },
+                {
+                  "key": "comment_id",
+                  "value": "6718336922143735814",
+                  "description": "Parent comment_id to fetch replies for",
+                  "disabled": false
+                },
+                {
+                  "key": "count",
+                  "value": "20",
+                  "description": "Number of reply comments (1-50)",
+                  "disabled": false
+                },
+                {
+                  "key": "cursor",
+                  "value": "0",
+                  "description": "Pagination cursor",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "35. Nested Comment Replies Extractor (with Commenter Region & Likes) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "36. Search TikTok Videos by Keyword & Viral Velocity (Views/Hour Ranking)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/search-videos",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "search-videos"
+              ],
+              "query": [
+                {
+                  "key": "keyword",
+                  "value": "kem chong nang",
+                  "description": "Search keyword (e.g. kem chong nang, tiktok shop finds, skincare)",
+                  "disabled": false
+                },
+                {
+                  "key": "count",
+                  "value": "10",
+                  "description": "Number of videos to return (1-20)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR, MY, PH, SG, GB)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "36. Search TikTok videos by keyword across 22+ countries with no-watermark MP4 links and 64-bit Snowflake viral velocity (views_per_hour) scoring."
+          },
+          "response": []
+        },
+        {
+          "name": "40. TikTok Algorithm VQScore Auditor, Viral Velocity, Duet/Stitch Permission & Anti-C2PA FFmpeg Blueprint",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/viral-algorithm-audit",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "viral-algorithm-audit"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "TikTok video URL or numeric video_id",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "40. Audit any TikTok video's hidden internal VQScore (0-100 FYP threshold >=65.0), audio loudness LUFS, hourly viral velocity, Duet/Stitch permissions, and get the anti-recode / anti-C2PA FFmpeg encoding recipe."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Music, StrongBeat & CapCut",
+      "item": [
+        {
+          "name": "7. Video Original Sound / Music MP3 Stream & Track Metadata",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/music",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "music"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "TikTok video URL or numeric video_id (also accepts ?video_id= or ?id=)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "7. Video Original Sound / Music MP3 Stream & Track Metadata — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "27. Multi-Country Commercial Copyright-Safe Music + AutoCut StrongBeat Onsets Drum-Beat JSON",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/commercial-music-beats",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "commercial-music-beats"
+              ],
+              "query": [
+                {
+                  "key": "count",
+                  "value": "5",
+                  "description": "Number of commercial tracks to return (1-20)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                },
+                {
+                  "key": "cursor",
+                  "value": "0",
+                  "description": "Pagination cursor",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "27. Multi-Country Commercial Copyright-Safe Music + AutoCut StrongBeat Onsets Drum-Beat JSON — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "28. CapCut Template (mv_id) Viral Video Analytics (Global Multi-Country)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/capcut-template-videos",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "capcut-template-videos"
+              ],
+              "query": [
+                {
+                  "key": "mv_id",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "CapCut numeric mv_id or TikTok video URL containing a CapCut anchor",
+                  "disabled": false
+                },
+                {
+                  "key": "count",
+                  "value": "10",
+                  "description": "Number of viral videos to return (1-20)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "28. CapCut Template (mv_id) Viral Video Analytics (Global Multi-Country) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "32. Effect / Filter Discovery & Viral Videos Using Any Effect (Real-Time Edge)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/effect-sticker-videos",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "effect-sticker-videos"
+              ],
+              "query": [
+                {
+                  "key": "sticker_id",
+                  "value": "",
+                  "description": "Optional numeric effect/sticker_id (auto-discovers trending effects if omitted)",
+                  "disabled": true
+                },
+                {
+                  "key": "count",
+                  "value": "10",
+                  "description": "Number of viral videos to return (1-20)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "32. Effect / Filter Discovery & Viral Videos Using Any Effect (Real-Time Edge) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "33. Unlimited Copyright-Free Creator Sounds & Commercial Music Collection Playlists",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/unlimited-music-playlists",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "unlimited-music-playlists"
+              ],
+              "query": [
+                {
+                  "key": "count",
+                  "value": "15",
+                  "description": "Number of unlimited creator sounds to return (1-30)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "33. Unlimited Copyright-Free Creator Sounds & Commercial Music Collection Playlists — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "TikTok Shop (OEC) & Affiliate",
+      "item": [
+        {
+          "name": "9. Multi-Country TikTok Shop Product (PDP): SKUs, Stock, Studio origin-jpeg Images & Copywriting Blocks",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/shop-product",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "shop-product"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://vt.tiktok.com/ZS9fE6SehCja8-NGCg0/",
+                  "description": "vt.tiktok.com shortlink, shop.tiktok.com URL, or numeric product_id (auto-detects or falls back across US/GB/ID/TH/MY/PH/SG/VN)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "",
+                  "description": "Optional market code override: ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "9. Multi-Country TikTok Shop Product (PDP): SKUs, Stock, Studio origin-jpeg Images & Copywriting Blocks — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "10. Multi-Country TikTok Shop Seller Storefront, Mall Status, Sold Count & Categories (Real-Time Edge)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/shop-seller",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "shop-seller"
+              ],
+              "query": [
+                {
+                  "key": "seller_id",
+                  "value": "7494613065224063735",
+                  "description": "19-digit TikTok Shop OEC seller_id",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "10. Multi-Country TikTok Shop Seller Storefront, Mall Status, Sold Count & Categories (Real-Time Edge) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "11. Multi-Country Creator Affiliate Showcase Tabs & Affiliate AB Flags (Real-Time Edge)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/creator-showcase",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "creator-showcase"
+              ],
+              "query": [
+                {
+                  "key": "uid",
+                  "value": "6816691226508608513",
+                  "description": "TikTok creator numeric user_id / uid",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "11. Multi-Country Creator Affiliate Showcase Tabs & Affiliate AB Flags (Real-Time Edge) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "13. Official vt.tiktok.com Shortlink & Affiliate Deeplink Minter (Real-Time Edge)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/shorten-link",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "shorten-link"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://shop.tiktok.com/view/product/1735171805700392934?region=VN",
+                  "description": "Target TikTok or TikTok Shop URL to shorten",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "13. Official vt.tiktok.com Shortlink & Affiliate Deeplink Minter (Real-Time Edge) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "18. Multi-Country TikTok Shop E-Commerce Trending Search Prefetch Keywords (Real-Time Edge)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/shop-trending-keywords",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "shop-trending-keywords"
+              ],
+              "query": [
+                {
+                  "key": "count",
+                  "value": "10",
+                  "description": "Number of trending e-commerce keywords (1-30)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "18. Multi-Country TikTok Shop E-Commerce Trending Search Prefetch Keywords (Real-Time Edge) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "19. Multi-Country Long-Tail SEO Autocomplete Suggestions & National TextNet Keywords (Real-Time Edge)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/search-suggestions",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "search-suggestions"
+              ],
+              "query": [
+                {
+                  "key": "keyword",
+                  "value": "wireless microphone",
+                  "description": "Seed keyword in any language",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                },
+                {
+                  "key": "include_cached",
+                  "value": "0",
+                  "description": "Set to 1 to also include national cached top keywords with TextNet industry IDs",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "19. Multi-Country Long-Tail SEO Autocomplete Suggestions & National TextNet Keywords (Real-Time Edge) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "20. Deep vt.tiktok.com Attribution Decoder: chain_key, ug_btm, Sharer @username & Product ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/parse-affiliate-link",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "parse-affiliate-link"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://vt.tiktok.com/ZS9fE6SehCja8-NGCg0/",
+                  "description": "vt.tiktok.com or shop.tiktok.com affiliate link",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "20. Deep vt.tiktok.com Attribution Decoder: chain_key, ug_btm, Sharer @username & Product ID — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "21. Official TikCode & Share QR Code PNG/WebP Generator (Real-Time Edge)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/qrcode",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "qrcode"
+              ],
+              "query": [
+                {
+                  "key": "target_id",
+                  "value": "6816691226508608513",
+                  "description": "Target numeric user_id, product_id, or room_id",
+                  "disabled": false
+                },
+                {
+                  "key": "schema_type",
+                  "value": "4",
+                  "description": "Entity schema_type (4=User Profile, 1=Video, 19=Live Room)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "21. Official TikCode & Share QR Code PNG/WebP Generator (Real-Time Edge) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "22. Multi-Country Native aweme://ec/ Deep-Link Builder: Pin Product #1 on Storefront & 1-Click SKU",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/deeplink-builder",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "deeplink-builder"
+              ],
+              "query": [
+                {
+                  "key": "product_id",
+                  "value": "1735171805700392934",
+                  "description": "19-digit TikTok Shop product_id",
+                  "disabled": false
+                },
+                {
+                  "key": "seller_id",
+                  "value": "7496284048136506342",
+                  "description": "Optional 19-digit seller_id for Storefront #1 product pinning",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                },
+                {
+                  "key": "chain_key",
+                  "value": "",
+                  "description": "Optional affiliate chain_key",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "22. Multi-Country Native aweme://ec/ Deep-Link Builder: Pin Product #1 on Storefront & 1-Click SKU — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "38. 1-Click TikTok Shop AI Video Factory Pack (Studio origin-jpeg + 5-Part Script + StrongBeat Timeline)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/shop-video-factory-pack",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "shop-video-factory-pack"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://vt.tiktok.com/ZS9fE6SehCja8-NGCg0/",
+                  "description": "TikTok Shop product URL, vt.tiktok.com shortlink, or product_id",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "38. Generate a complete 1-click TikTok Shop review video production package: 20+ uncompressed studio origin-jpeg images, 5-part voiceover script from 34 copywriting desc_blocks, commercial music with StrongBeat scene cut timeline, type:35 cart anchor JSON, and Storefront #1 product pin deeplink."
+          },
+          "response": []
+        },
+        {
+          "name": "39. Kalodata / FastMoss Clone: KOL & Competitor TikTok Shop Hero Product & Whisper Script Harvester",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/kol-shop-harvester",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "kol-shop-harvester"
+              ],
+              "query": [
+                {
+                  "key": "username",
+                  "value": "hasaki.vn",
+                  "description": "TikTok creator or shop username without @ (e.g. hasaki.vn)",
+                  "disabled": false
+                },
+                {
+                  "key": "limit",
+                  "value": "8",
+                  "description": "Number of latest videos to scan in parallel (1-12)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "39. Scan any KOL, KOC, or competitor @username's latest videos to harvest all pinned TikTok Shop products (type:35), rank Hero Products by promotion frequency, and extract all Whisper ASR .vtt sales scripts and VQScores."
+          },
+          "response": []
+        },
+        {
+          "name": "42. 730KB National Hot Search Keywords Dictionary (922 Words + ByteDance TextNet AI Taxonomy)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/national-keywords-taxonomy",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "national-keywords-taxonomy"
+              ],
+              "query": [
+                {
+                  "key": "filter",
+                  "value": "",
+                  "description": "Optional keyword or textnet_id filter",
+                  "disabled": true
+                },
+                {
+                  "key": "limit",
+                  "value": "60",
+                  "description": "Number of keywords to return (1-300)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "42. Fetch the 730KB national cached search keywords dictionary (/aweme/v1/search/sug_cached_words/) with ByteDance TextNet AI taxonomy classification and Trends Billboard info."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "TikTok Live (Webcast) & Ad & Creative Analytics",
+      "item": [
+        {
+          "name": "12. TikTok Live Room: Direct FLV/HLS + Audio-Only Streams, Total Enter Count & Pinned Live Product",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/live-room",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "live-room"
+              ],
+              "query": [
+                {
+                  "key": "username",
+                  "value": "hasaki.vn",
+                  "description": "TikTok @username or numeric room_id (global)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "12. TikTok Live Room: Direct FLV/HLS + Audio-Only Streams, Total Enter Count & Pinned Live Product — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "29. Batch Live Room Check-Alive & Multi-Currency Diamond Recharge Packages (Real-Time Live Analytics)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/live-check-alive",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "live-check-alive"
+              ],
+              "query": [
+                {
+                  "key": "room_ids",
+                  "value": "7707865078574041864,7707996488437156615",
+                  "description": "Comma-separated numeric Live room_ids",
+                  "disabled": false
+                },
+                {
+                  "key": "include_diamonds",
+                  "value": "0",
+                  "description": "Set to 1 to include official Diamond recharge packages in the target region currency",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "29. Batch Live Room Check-Alive & Multi-Currency Diamond Recharge Packages (Real-Time Live Analytics) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "30. Real-Time TikTok Ad & Creative Analytics, Trending Short Dramas (250M+ Views) & Internal ML Predicted CTR Score",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/ad-drama-spy",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "ad-drama-spy"
+              ],
+              "query": [
+                {
+                  "key": "keyword",
+                  "value": "ceo billionaire",
+                  "description": "Short drama / ad search keyword to inspect ML predicted CTR score",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "30. Real-Time TikTok Ad & Creative Analytics, Trending Short Dramas (250M+ Views) & Internal ML Predicted CTR Score — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "34. Live Topic/Game Category Tree & Official 1.4MB Live Gift Dictionary (Diamond Prices)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/live-categories-gifts",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "live-categories-gifts"
+              ],
+              "query": [
+                {
+                  "key": "region",
+                  "value": "US",
+                  "description": "ISO 2-letter country/market code (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)",
+                  "disabled": false
+                },
+                {
+                  "key": "include_gifts",
+                  "value": "1",
+                  "description": "Set to 1 to include the official TikTok Live Gift catalog with diamond prices",
+                  "disabled": false
+                },
+                {
+                  "key": "gift_limit",
+                  "value": "30",
+                  "description": "Max gift items to return (1-100)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "34. Live Topic/Game Category Tree & Official 1.4MB Live Gift Dictionary (Diamond Prices) — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "41. E-Commerce Live Shopping Monitor (Audio-Only STT Stream, Pinned Pop Product, Top Buyer Rank & Total Enters)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/live-shopping-spy",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "live-shopping-spy"
+              ],
+              "query": [
+                {
+                  "key": "username",
+                  "value": "hasaki.vn",
+                  "description": "TikTok host username or numeric room_id (e.g. hasaki.vn)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "41. Extract low-bandwidth Audio-Only FLV stream for Whisper STT eavesdropping, total customer enter count (even post-live), pinned live product, and E-Commerce Top Buyer Ranking."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Batch Operations",
+      "item": [
+        {
+          "name": "14. Batch 10x Parallel No-Watermark Video Hydrator",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/batch-videos",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "batch-videos"
+              ],
+              "query": [
+                {
+                  "key": "urls",
+                  "value": "7708707570608835861,6718335390845095173",
+                  "description": "Up to 10 comma-separated video URLs or IDs",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "14. Batch 10x Parallel No-Watermark Video Hydrator — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "15. Batch 10x Parallel Creator Analytics & Bio Email Lead Extractor",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/batch-users",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "batch-users"
+              ],
+              "query": [
+                {
+                  "key": "usernames",
+                  "value": "khaby.lame,hasaki.vn",
+                  "description": "Up to 10 comma-separated @usernames",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "15. Batch 10x Parallel Creator Analytics & Bio Email Lead Extractor — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "AI Whisper, Glide LLM & Hooks",
+      "item": [
+        {
+          "name": "23. Instant 0.2s Whisper ASR WEBVTT Subtitle Downloader & Time-Synced Transcript Parser",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/video-transcript",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "video-transcript"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "TikTok video URL or numeric video_id (also accepts ?video_id= or ?id=)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "23. Instant 0.2s Whisper ASR WEBVTT Subtitle Downloader & Time-Synced Transcript Parser — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "24. AI Neural Subtitle Localization: Translate Time-Synced WEBVTT Video Subtitles in 0.11s Free",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/translate-subtitle",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "translate-subtitle"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "TikTok video URL or numeric video_id",
+                  "disabled": false
+                },
+                {
+                  "key": "target_lang",
+                  "value": "en",
+                  "description": "Target language code (en, es, pt, fr, de, vi, id, th, zh-Hans, ko, ja, ar)",
+                  "disabled": false
+                },
+                {
+                  "key": "subtitle_id",
+                  "value": "7708707668990348048",
+                  "description": "Optional subtitle_id (auto-detected if omitted)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "24. AI Neural Subtitle Localization: Translate Time-Synced WEBVTT Video Subtitles in 0.11s Free — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "25. E-Commerce Neural Machine Translation: Batch Translate Product Titles/Specs Free",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/translate-text",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "translate-text"
+              ],
+              "query": [
+                {
+                  "key": "text",
+                  "value": "Camera chống rung 4K|Kem chống nắng kiềm dầu",
+                  "description": "Pipe-separated texts to batch translate",
+                  "disabled": false
+                },
+                {
+                  "key": "target_lang",
+                  "value": "en",
+                  "description": "Target language code (en, es, pt, fr, de, vi, id, th, zh-Hans, ko, ja, ar)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "25. E-Commerce Neural Machine Translation: Batch Translate Product Titles/Specs Free — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        },
+        {
+          "name": "26. Tako AI Curiosity Hook Generator: 3-Second Onboarding Hook Questions for Any Video",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/ai-curiosity-hooks",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "ai-curiosity-hooks"
+              ],
+              "query": [
+                {
+                  "key": "video_id",
+                  "value": "7708707570608835861",
+                  "description": "TikTok video_id or video URL",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "26. Tako AI Curiosity Hook Generator: 3-Second Onboarding Hook Questions for Any Video — Global Multi-Region Support (US, GB, VN, ID, TH, MY, PH, SG, BR, MX, JP, KR, TW, DE, FR, ES, IT, CA, AU, SA, AE)."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "AI Subtitles, Neural Translation & AutoCut Audio",
+      "item": [
+        {
+          "name": "37. Official TikTok Trending Music Chart Billboard (Top 30) & Sound Intelligence",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/music-videos",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "music-videos"
+              ],
+              "query": [
+                {
+                  "key": "music_id",
+                  "value": "https://www.tiktok.com/@hasaki.vn/video/7708707570608835861",
+                  "description": "Optional TikTok video URL or music_id to extract sound details",
+                  "disabled": false
+                },
+                {
+                  "key": "count",
+                  "value": "15",
+                  "description": "Number of chart tracks to return (1-30)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "37. Fetch the official TikTok Trending Music Chart (/tiktok/music/chart/v1/), hot trending sounds, and track metadata across 22+ countries."
+          },
+          "response": []
+        },
+        {
+          "name": "43. 0.06s Gen-Z Caption & Slang Neural Translator (ByteDance AI Lab glide_v3_2 LLM)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-RapidAPI-Key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              },
+              {
+                "key": "X-RapidAPI-Host",
+                "value": "{{RAPIDAPI_HOST}}",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://{{RAPIDAPI_HOST}}/api/v1/tiktok/caption-genz-translator",
+              "protocol": "https",
+              "host": [
+                "{{RAPIDAPI_HOST}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "tiktok",
+                "caption-genz-translator"
+              ],
+              "query": [
+                {
+                  "key": "video_id",
+                  "value": "7708707570608835861",
+                  "description": "TikTok video_id or video URL",
+                  "disabled": false
+                },
+                {
+                  "key": "target_lang",
+                  "value": "en",
+                  "description": "Target language code (en, vi, th, id, zh-Hans, ja, ko, es)",
+                  "disabled": false
+                },
+                {
+                  "key": "region",
+                  "value": "VN",
+                  "description": "ISO 2-letter country/market code (VN, US, ID, TH, BR)",
+                  "disabled": false
+                }
+              ]
+            },
+            "description": "43. Translate any TikTok video caption (including local Gen-Z slang and emojis) into any target language in ~66ms via ByteDance's internal glide_v3_2 LLM (/aweme/v1/translation/description/)."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

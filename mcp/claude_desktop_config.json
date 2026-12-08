@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jistudio-tiktok-shop": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://tiktok-scraper-api.minhnghiathcstp.workers.dev/mcp",
+        "--header",
+        "X-RapidAPI-Key:YOUR_RAPIDAPI_KEY"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "tiktok-shop-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency TikTok & TikTok Shop MCP Server (stdio JSON-RPC 2.0) + Node.js ESM SDK covering 43 global endpoints across 22+ countries",
+  "type": "module",
+  "main": "./node/index.mjs",
+  "exports": {
+    ".": "./node/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "node/",
+    "mcp/",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "tiktok",
+    "tiktok-shop",
+    "claude-desktop",
+    "cursor",
+    "rapidapi"
+  ],
+  "author": "JiStudio <dev@jistudio.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jistudiodev/tiktok-shop-mcp.git"
+  },
+  "homepage": "https://jistudiodev.github.io/tiktok-shop-mcp/",
+  "bin": {
+    "tiktok-shop-mcp": "./bin/tiktok-mcp.mjs"
+  }
+}

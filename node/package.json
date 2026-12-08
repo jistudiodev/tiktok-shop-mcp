@@ -1,0 +1,8 @@
+{
+  "name": "@jistudiodev/tiktok-shop-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "description": "Zero-dependency Node.js SDK + Remote MCP config for TikTok & TikTok Shop Global API",
+  "license": "MIT"
+}
